@@ -1,0 +1,320 @@
+{
+  "SF-THY-001": {
+    "product": "Thyme",
+    "latin": "Thymus vulgaris",
+    "cut": "Whole leaf",
+    "steam": "Steam-treated (per supplier)",
+    "packed": "Nov 30, 2026",
+    "supplier_test": {
+      "source": "Supplier's own lab, Nov 30, 2026",
+      "Moisture": "6.8",
+      "Volatile oil": "1.3",
+      "Total ash": "9.4",
+      "Acid-insoluble ash": "0.96",
+      "Salmonella": "Absent"
+    },
+    "us_lab": {
+      "lab_name": "",
+      "report_date": "",
+      "report_pdf": "",
+      "results": {
+        "Moisture": "",
+        "Volatile oil": "",
+        "Total ash": "",
+        "Acid-insoluble ash": "",
+        "Salmonella": "",
+        "E. coli": "",
+        "Aerobic plate count": "",
+        "Yeast & mold": ""
+      }
+    }
+  },
+  "SF-THY-003": {
+    "product": "Thyme",
+    "latin": "Thymus vulgaris",
+    "cut": "Whole leaf",
+    "steam": "Steam-treated (per supplier)",
+    "packed": "Nov 30, 2026",
+    "supplier_test": null,
+    "us_lab": {
+      "lab_name": "",
+      "report_date": "",
+      "report_pdf": "",
+      "results": {
+        "Moisture": "",
+        "Volatile oil": "",
+        "Total ash": "",
+        "Acid-insoluble ash": "",
+        "Salmonella": "",
+        "E. coli": "",
+        "Aerobic plate count": "",
+        "Yeast & mold": ""
+      }
+    }
+  },
+  "SF-FEN-001": {
+    "product": "Fennel seed",
+    "latin": "Foeniculum vulgare",
+    "cut": "Whole seed",
+    "steam": "Steam-treated (per supplier)",
+    "packed": "Nov 30, 2026",
+    "supplier_test": {
+      "source": "Supplier's own lab, Nov 30, 2026",
+      "Moisture": "3.6",
+      "Volatile oil": "1.0",
+      "Total ash": "8.1",
+      "Acid-insoluble ash": "0.73",
+      "Salmonella": "Absent"
+    },
+    "us_lab": {
+      "lab_name": "",
+      "report_date": "",
+      "report_pdf": "",
+      "results": {
+        "Moisture": "",
+        "Volatile oil": "",
+        "Total ash": "",
+        "Acid-insoluble ash": "",
+        "Salmonella": "",
+        "E. coli": "",
+        "Aerobic plate count": "",
+        "Yeast & mold": ""
+      }
+    }
+  },
+  "SF-FEN-002": {
+    "product": "Fennel seed",
+    "latin": "Foeniculum vulgare",
+    "cut": "Whole seed",
+    "steam": "Steam-treated (per supplier)",
+    "packed": "Nov 30, 2026",
+    "supplier_test": null,
+    "us_lab": {
+      "lab_name": "",
+      "report_date": "",
+      "report_pdf": "",
+      "results": {
+        "Moisture": "",
+        "Volatile oil": "",
+        "Total ash": "",
+        "Acid-insoluble ash": "",
+        "Salmonella": "",
+        "E. coli": "",
+        "Aerobic plate count": "",
+        "Yeast & mold": ""
+      }
+    }
+  },
+  "SF-FEN-003": {
+    "product": "Fennel seed",
+    "latin": "Foeniculum vulgare",
+    "cut": "Whole seed",
+    "steam": "Not confirmed",
+    "packed": "Nov 30, 2026",
+    "supplier_test": null,
+    "us_lab": {
+      "lab_name": "",
+      "report_date": "",
+      "report_pdf": "",
+      "results": {
+        "Moisture": "",
+        "Volatile oil": "",
+        "Total ash": "",
+        "Acid-insoluble ash": "",
+        "Salmonella": "",
+        "E. coli": "",
+        "Aerobic plate count": "",
+        "Yeast & mold": ""
+      }
+    }
+  },
+  "SF-ANI-001": {
+    "product": "Anise seed",
+    "latin": "Pimpinella anisum",
+    "cut": "Whole seed",
+    "steam": "Steam-treated (per supplier)",
+    "packed": "Nov 30, 2026",
+    "supplier_test": {
+      "source": "Supplier's own lab, Nov 30, 2026",
+      "Moisture": "3.9",
+      "Volatile oil": "1.0",
+      "Total ash": "8.6",
+      "Acid-insoluble ash": "0.93",
+      "Salmonella": "Absent"
+    },
+    "us_lab": {
+      "lab_name": "",
+      "report_date": "",
+      "report_pdf": "",
+      "results": {
+        "Moisture": "",
+        "Volatile oil": "",
+        "Total ash": "",
+        "Acid-insoluble ash": "",
+        "Salmonella": "",
+        "E. coli": "",
+        "Aerobic plate count": "",
+        "Yeast & mold": ""
+      }
+    }
+  },
+  "SF-COR-001": {
+    "product": "Coriander seed",
+    "latin": "Coriandrum sativum",
+    "cut": "Whole seed",
+    "steam": "Steam-treated (per supplier)",
+    "packed": "Nov 30, 2026",
+    "supplier_test": {
+      "source": "Supplier's own lab, Nov 30, 2026",
+      "Moisture": "4.6",
+      "Volatile oil": "Not tested",
+      "Total ash": "7.0",
+      "Acid-insoluble ash": "0.64",
+      "Salmonella": "Absent"
+    },
+    "us_lab": {
+      "lab_name": "",
+      "report_date": "",
+      "report_pdf": "",
+      "results": {
+        "Moisture": "",
+        "Volatile oil": "",
+        "Total ash": "",
+        "Acid-insoluble ash": "",
+        "Salmonella": "",
+        "E. coli": "",
+        "Aerobic plate count": "",
+        "Yeast & mold": ""
+      }
+    }
+  },
+  "SF-COR-002": {
+    "product": "Coriander seed",
+    "latin": "Coriandrum sativum",
+    "cut": "Whole seed",
+    "steam": "Steam-treated (per supplier)",
+    "packed": "Nov 30, 2026",
+    "supplier_test": null,
+    "us_lab": {
+      "lab_name": "",
+      "report_date": "",
+      "report_pdf": "",
+      "results": {
+        "Moisture": "",
+        "Volatile oil": "",
+        "Total ash": "",
+        "Acid-insoluble ash": "",
+        "Salmonella": "",
+        "E. coli": "",
+        "Aerobic plate count": "",
+        "Yeast & mold": ""
+      }
+    }
+  },
+  "SF-DLW-001": {
+    "product": "Dill weed",
+    "latin": "Anethum graveolens",
+    "cut": "Machine-dried",
+    "steam": "Steam-treated (per supplier)",
+    "packed": "Nov 30, 2026",
+    "supplier_test": {
+      "source": "Supplier's own lab, Nov 30, 2026",
+      "Moisture": "6.1",
+      "Volatile oil": "Not tested",
+      "Total ash": "9.4",
+      "Acid-insoluble ash": "1.1",
+      "Salmonella": "Absent"
+    },
+    "us_lab": {
+      "lab_name": "",
+      "report_date": "",
+      "report_pdf": "",
+      "results": {
+        "Moisture": "",
+        "Volatile oil": "",
+        "Total ash": "",
+        "Acid-insoluble ash": "",
+        "Salmonella": "",
+        "E. coli": "",
+        "Aerobic plate count": "",
+        "Yeast & mold": ""
+      }
+    }
+  },
+  "SF-DLW-003": {
+    "product": "Dill weed",
+    "latin": "Anethum graveolens",
+    "cut": "Machine-dried",
+    "steam": "Steam-treated (per supplier)",
+    "packed": "Nov 30, 2026",
+    "supplier_test": null,
+    "us_lab": {
+      "lab_name": "",
+      "report_date": "",
+      "report_pdf": "",
+      "results": {
+        "Moisture": "",
+        "Volatile oil": "",
+        "Total ash": "",
+        "Acid-insoluble ash": "",
+        "Salmonella": "",
+        "E. coli": "",
+        "Aerobic plate count": "",
+        "Yeast & mold": ""
+      }
+    }
+  },
+  "SF-DLW-002": {
+    "product": "Dill weed",
+    "latin": "Anethum graveolens",
+    "cut": "Sun-dried",
+    "steam": "Steam-treated (per supplier)",
+    "packed": "Nov 30, 2026",
+    "supplier_test": {
+      "source": "Supplier's own lab, Nov 30, 2026",
+      "Moisture": "6.5",
+      "Volatile oil": "Not tested",
+      "Total ash": "10.2",
+      "Acid-insoluble ash": "1.1",
+      "Salmonella": "Absent"
+    },
+    "us_lab": {
+      "lab_name": "",
+      "report_date": "",
+      "report_pdf": "",
+      "results": {
+        "Moisture": "",
+        "Volatile oil": "",
+        "Total ash": "",
+        "Acid-insoluble ash": "",
+        "Salmonella": "",
+        "E. coli": "",
+        "Aerobic plate count": "",
+        "Yeast & mold": ""
+      }
+    }
+  },
+  "SF-DLS-001": {
+    "product": "Dill seed",
+    "latin": "Anethum graveolens",
+    "cut": "Whole seed",
+    "steam": "Steam-treated (per supplier)",
+    "packed": "Nov 30, 2026",
+    "supplier_test": null,
+    "us_lab": {
+      "lab_name": "",
+      "report_date": "",
+      "report_pdf": "",
+      "results": {
+        "Moisture": "",
+        "Volatile oil": "",
+        "Total ash": "",
+        "Acid-insoluble ash": "",
+        "Salmonella": "",
+        "E. coli": "",
+        "Aerobic plate count": "",
+        "Yeast & mold": ""
+      }
+    }
+  }
+}
