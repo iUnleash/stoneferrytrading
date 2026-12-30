@@ -21,9 +21,20 @@ def tbl(rows): return '<div class="tw"><table><tr><th>Test</th><th>Unit</th><th>
 n=0
 for p,v in pouches.items():
     c=v['code']; L=lots[c]; st=L.get('supplier_test'); lab=L['us_lab']
-    if st:
+    ss=L.get('supplier_spec')
+    if st and ss:
+        UNIT={'Moisture':'%','Total ash':'%','Acid-insoluble ash':'%'}
+        def rv(t):
+            if t=='Particle size': return ss['Particle size result']
+            v=st.get(t,'')
+            if t=='Volatile oil' and ss[t]=='n/a': return 'n/a'
+            if not v or v=='Not tested': return 'Not tested'
+            return v+UNIT.get(t,'')
+        rows=[(t,ss[t],rv(t),'' if rv(t) not in ('Not tested','n/a') else ' class="note"') for t in ['Purity','Moisture','Volatile oil','Total ash','Acid-insoluble ash','Particle size','Aerobic plate count','Yeast & mold','E. coli','Salmonella']]
+        ct='<div class="tw"><table><tr><th>Test</th><th>Spec</th><th>Result</th></tr>'+''.join(f'<tr><td>{E(a)}</td><td>{E(s_)}</td><td{cl}>{E(r)}</td></tr>' for a,s_,r,cl in rows)+'</table></div>'+f'<p class="note">Spec: the supplier\'s spec sheet ({E(ss["source"])}). Results: {E(st["source"])}, not checked by a US lab.</p>'
+    elif st:
         ct=tbl([(t,'' if t=='Salmonella' else UNITS[t],st[t],'') for t in UNITS if t in st])+f'<p class="note">Source: {E(st["source"])}. Supplier numbers, not yet checked by a US lab.</p>'
-    else: ct='<p>Supplier certificate of analysis to follow.</p>'
+    else: ct='<p>The supplier\'s specification and certificate of analysis will be added here when received.</p>'
     res=lab.get('results',{})
     lt=tbl([(t,UNITS[t],res.get(t) or 'Pending','' if res.get(t) else ' class="pend"') for t in UNITS])
     if any(res.values()):
@@ -38,7 +49,7 @@ for p,v in pouches.items():
 <p><i>{E(L["latin"])}</i> · {E(L["cut"])} · {E(L["steam"])}</p>
 <div class="kv"><div><span>Lot code</span><b>{c}</b></div><div><span>Pouch</span><b>{p}</b></div><div><span>Origin</span><b>Egypt</b></div><div><span>Net weight</span><b>4 oz (113 g)</b></div><div><span>Packed</span><b>{E(L["packed"])}</b></div><div><span>Storage</span><b>Cool, dry place</b></div></div>
 <h2>{"US lab results" if any(res.values()) else "US lab testing"}</h2>{lt}{lnote}
-<h2>Supplier test results</h2>{ct}
+<h2>Supplier specification and test results</h2>{ct}
 <h2>Questions or a quote</h2><p>Email omar@stoneferrytrading.com or call +1 (703) 996-9726. Price, minimum order and lead time are quoted on request.</p>
 <p class="note">Evaluation sample, not for resale.</p>
 </div></main>

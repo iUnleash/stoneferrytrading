@@ -27,6 +27,20 @@
         "Aerobic plate count": "",
         "Yeast & mold": ""
       }
+    },
+    "supplier_spec": {
+      "source": "Thyme whole spec, issued Nov 2026",
+      "Purity": "≥ 99.5%",
+      "Moisture": "≤ 12%",
+      "Volatile oil": "≥ 0.5 mL/100 g",
+      "Total ash": "≤ 14%",
+      "Acid-insoluble ash": "≤ 2.5%",
+      "Particle size": "7-30 mesh",
+      "Particle size result": "+7: 1% · -30: 3%",
+      "Aerobic plate count": "≤ 50,000 cfu/g",
+      "Yeast & mold": "≤ 500 / ≤ 500 cfu/g",
+      "E. coli": "< 10 cfu/g",
+      "Salmonella": "Absent in 25 g"
     }
   },
   "SF-THY-003": {
@@ -80,6 +94,20 @@
         "Aerobic plate count": "",
         "Yeast & mold": ""
       }
+    },
+    "supplier_spec": {
+      "source": "Spec 71-06, issued Nov 12, 2026",
+      "Purity": "≥ 99%",
+      "Moisture": "≤ 12%",
+      "Volatile oil": "≥ 0.6 mL/100 g",
+      "Total ash": "≤ 9%",
+      "Acid-insoluble ash": "≤ 2%",
+      "Particle size": "Whole",
+      "Particle size result": "Whole",
+      "Aerobic plate count": "≤ 50,000 cfu/g",
+      "Yeast & mold": "≤ 500 / ≤ 500 cfu/g",
+      "E. coli": "< 10 cfu/g",
+      "Salmonella": "Absent in 25 g"
     }
   },
   "SF-FEN-002": {
@@ -156,6 +184,20 @@
         "Aerobic plate count": "",
         "Yeast & mold": ""
       }
+    },
+    "supplier_spec": {
+      "source": "Spec 74-06",
+      "Purity": "≥ 99%",
+      "Moisture": "≤ 10%",
+      "Volatile oil": "≥ 1.0 mL/100 g",
+      "Total ash": "≤ 12%",
+      "Acid-insoluble ash": "≤ 2.5%",
+      "Particle size": "Whole",
+      "Particle size result": "Whole",
+      "Aerobic plate count": "≤ 50,000 cfu/g",
+      "Yeast & mold": "≤ 500 / ≤ 500 cfu/g",
+      "E. coli": "< 10 cfu/g",
+      "Salmonella": "Absent in 25 g"
     }
   },
   "SF-COR-001": {
@@ -186,6 +228,20 @@
         "Aerobic plate count": "",
         "Yeast & mold": ""
       }
+    },
+    "supplier_spec": {
+      "source": "Spec 72-06, issued Nov 12, 2026",
+      "Purity": "≥ 99%",
+      "Moisture": "≤ 12%",
+      "Volatile oil": "≥ 0.4 mL/100 g",
+      "Total ash": "≤ 7%",
+      "Acid-insoluble ash": "≤ 1.5%",
+      "Particle size": "Whole",
+      "Particle size result": "Whole",
+      "Aerobic plate count": "≤ 50,000 cfu/g",
+      "Yeast & mold": "≤ 500 / ≤ 500 cfu/g",
+      "E. coli": "< 10 cfu/g",
+      "Salmonella": "Absent in 25 g"
     }
   },
   "SF-COR-002": {
@@ -239,6 +295,20 @@
         "Aerobic plate count": "",
         "Yeast & mold": ""
       }
+    },
+    "supplier_spec": {
+      "source": "Spec 37-03",
+      "Purity": "≥ 99.5%",
+      "Moisture": "≤ 8%",
+      "Volatile oil": "n/a",
+      "Total ash": "≤ 15%",
+      "Acid-insoluble ash": "≤ 2.5%",
+      "Particle size": "7-50 mesh",
+      "Particle size result": "+7: 0% · -50: 3%",
+      "Aerobic plate count": "≤ 50,000 cfu/g",
+      "Yeast & mold": "≤ 500 / ≤ 500 cfu/g",
+      "E. coli": "< 10 cfu/g",
+      "Salmonella": "Absent in 25 g"
     }
   },
   "SF-DLW-003": {
@@ -292,6 +362,20 @@
         "Aerobic plate count": "",
         "Yeast & mold": ""
       }
+    },
+    "supplier_spec": {
+      "source": "Spec 36-03, issued Nov 12, 2026",
+      "Purity": "≥ 99.5%",
+      "Moisture": "≤ 10%",
+      "Volatile oil": "n/a",
+      "Total ash": "≤ 15%",
+      "Acid-insoluble ash": "≤ 2%",
+      "Particle size": "7-50 mesh",
+      "Particle size result": "+7: 1% · -50: 3%",
+      "Aerobic plate count": "≤ 50,000 cfu/g",
+      "Yeast & mold": "≤ 500 / ≤ 500 cfu/g",
+      "E. coli": "< 10 cfu/g",
+      "Salmonella": "Absent in 25 g"
     }
   },
   "SF-DLS-001": {
