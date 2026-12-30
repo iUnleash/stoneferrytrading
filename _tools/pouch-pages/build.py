@@ -30,14 +30,14 @@ for p,v in pouches.items():
         meta=' · '.join(x for x in [E(lab.get('lab_name','')),('Report date '+E(lab['report_date'])) if lab.get('report_date') else ''] if x)
         lnote=f'<p class="note">{meta}.</p>' if meta else ''
         if lab.get('report_pdf'): lnote+=f'<p><a href="/s/reports/{E(lab["report_pdf"])}">Download the lab report (PDF)</a></p>'
-    else: lnote='<p class="note">Testing at an independent US lab. Results will be posted on this page when ready.</p>'
+    else: lt=''; lnote='<p>This evaluation sample has not been tested at a US lab. Before any order ships, a sealed sample from that lot is tested at an accredited US lab for Salmonella, E. coli, aerobic plate count, and yeast and mold, and the results are sent to you.</p>'
     body=f'''<body>{hdr}
 <main><div class="wrap">
 <div class="eyebrow">Evaluation sample · pouch {p}</div>
 <h1>{E(L["product"])}</h1>
 <p><i>{E(L["latin"])}</i> · {E(L["cut"])} · {E(L["steam"])}</p>
 <div class="kv"><div><span>Lot code</span><b>{c}</b></div><div><span>Pouch</span><b>{p}</b></div><div><span>Origin</span><b>Egypt</b></div><div><span>Net weight</span><b>4 oz (113 g)</b></div><div><span>Packed</span><b>{E(L["packed"])}</b></div><div><span>Storage</span><b>Cool, dry place</b></div></div>
-<h2>US lab results</h2>{lt}{lnote}
+<h2>{"US lab results" if any(res.values()) else "US lab testing"}</h2>{lt}{lnote}
 <h2>Supplier test results</h2>{ct}
 <h2>Questions or a quote</h2><p>Email omar@stoneferrytrading.com or call +1 (703) 996-9726. Price, minimum order and lead time are quoted on request.</p>
 <p class="note">Evaluation sample, not for resale.</p>
